@@ -1,0 +1,21 @@
+{
+  "name": "unkernel-do",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "unkernel": "^0.3.0-261211-8c60aa6"
+  },
+  "private": "true",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261209.1",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.173.1"
+  }
+}
