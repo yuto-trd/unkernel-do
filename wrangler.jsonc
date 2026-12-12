@@ -1,1 +1,0 @@
-{"compatibility_date":"2025-11-01","define":{"import.meta.url":"\"https://unkernel.invalid/\""},"durable_objects":{"bindings":[{"class_name":"LinuxBox","name":"LINUX_BOX"}]},"main":"src/index.ts","name":"unkernel-do","rules":[{"fallthrough":true,"globs":["**/*.wasm"],"type":"CompiledWasm"}]}
