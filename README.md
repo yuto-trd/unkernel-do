@@ -34,5 +34,7 @@ curl -X POST localhost:3000/api/exec -H 'content-type: application/json' -d '{"c
 - unkernel の web エントリーは読み込み時に `import.meta.url` から未使用
   アセットの URL を組み立て、workerd ではエラーになるため、
   `scripts/patch-unkernel.mjs`（postinstall）で無害な URL に差し替えています。
+  あわせて、GL レンダラーの動的 import（Arkor のビルド監査で拒否される）も
+  同スクリプトで無効化しています。
 - カーネルのメモリは 128MiB、kwemu の JIT は無効（Workers では動的 Wasm
   コンパイルが許可されないため）です。

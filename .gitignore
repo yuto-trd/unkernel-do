@@ -1,6 +1,7 @@
 node_modules/
 .next/
 .upwind/
+.arkor/
 .wrangler/
 .dev.vars
 next-env.d.ts
